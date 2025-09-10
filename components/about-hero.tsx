@@ -12,19 +12,19 @@ export function AboutHero() {
             <div className="lg:col-span-1 text-center lg:text-left">
               <div className="relative inline-block mb-6">
                 <div className="w-48 h-48 rounded-full bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center text-6xl font-bold text-primary mx-auto lg:mx-0">
-                  陈先生
+                  张
                 </div>
                 <div className="absolute -bottom-2 -right-2 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
                   <div className="w-3 h-3 bg-white rounded-full"></div>
                 </div>
               </div>
               <div className="space-y-2">
-                <h1 className="text-3xl font-bold">陈艺平</h1>
+                <h1 className="text-3xl font-bold">张三</h1>
                 <p className="text-lg text-muted-foreground">前端开发工程师</p>
                 <div className="flex items-center justify-center lg:justify-start gap-4 text-sm text-muted-foreground">
                   <div className="flex items-center gap-1">
                     <MapPin className="h-4 w-4" />
-                    <span>广州</span>
+                    <span>北京</span>
                   </div>
                   <div className="flex items-center gap-1">
                     <Calendar className="h-4 w-4" />
@@ -40,7 +40,7 @@ export function AboutHero() {
                 <h2 className="text-2xl font-bold mb-4">关于我</h2>
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p>
-                    你好！我是陈艺平，一名热爱技术的前端开发工程师。我专注于现代 Web 开发技术， 特别是 Vue.js、React 和
+                    你好！我是张三，一名热爱技术的前端开发工程师。我专注于现代 Web 开发技术， 特别是 Vue.js、React 和
                     Node.js 生态系统。
                   </p>
                   <p>

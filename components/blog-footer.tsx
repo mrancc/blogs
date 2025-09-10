@@ -10,7 +10,7 @@ export function BlogFooter() {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="h-8 w-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-bold">
-                陈
+                B
               </div>
               <span className="font-bold text-xl">我的博客</span>
             </div>
