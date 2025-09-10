@@ -12,7 +12,7 @@ export function AboutHero() {
             <div className="lg:col-span-1 text-center lg:text-left">
               <div className="relative inline-block mb-6">
                 <div className="w-48 h-48 rounded-full bg-gradient-to-br from-primary/20 to-secondary/20 flex items-center justify-center text-6xl font-bold text-primary mx-auto lg:mx-0">
-                  陈
+                  陈先生
                 </div>
                 <div className="absolute -bottom-2 -right-2 w-12 h-12 bg-green-500 rounded-full flex items-center justify-center">
                   <div className="w-3 h-3 bg-white rounded-full"></div>
