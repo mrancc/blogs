@@ -10,7 +10,7 @@ export function BlogFooter() {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="h-8 w-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-bold">
-                B
+                C
               </div>
               <span className="font-bold text-xl">我的博客</span>
             </div>
@@ -114,7 +114,7 @@ export function BlogFooter() {
         </div>
 
         <div className="mt-8 pt-8 border-t text-center text-sm text-muted-foreground">
-          <p>&copy; 2024 我的博客. 保留所有权利.</p>
+          <p>&copy; 2025 - 我的博客. 保留所有权利.</p>
         </div>
       </div>
     </footer>
