@@ -12,7 +12,7 @@ export function BlogHeader() {
   const [searchQuery, setSearchQuery] = useState("")
 
   const navigation = [
-    { name: "首页", href: "/" },
+    { name: "首页1", href: "/" },
     { name: "文章", href: "/articles" },
     { name: "分类", href: "/categories" },
     { name: "标签", href: "/tags" },

@@ -78,7 +78,7 @@ export function TagPosts({ tagSlug }: TagPostsProps) {
         {currentPosts.map((post) => (
           <Card key={post.id} className="group hover:shadow-lg transition-all duration-300">
             <CardHeader className="pb-4">
-              <div className="flex items-start justify-between gap-2 mb-3">
+              <div className="flex items-start justify-between gap-2 mb-3" >
                 <Link href={getCategoryUrl(post.category)}>
                   <Badge
                     variant="secondary"
